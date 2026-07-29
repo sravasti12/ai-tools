@@ -1,0 +1,12 @@
+[
+  {
+    "title": "K8s Pod Recovery",
+    "content": "When a Kubernetes pod fails due to a bad image or crash loop, use `kubectl rollout restart deployment/<name>` and check events with `kubectl describe pod <pod-name>`.",
+    "source": "runbook"
+  },
+  {
+    "title": "K8s Node Pressure",
+    "content": "If a node is under memory pressure, evict non-critical pods and scale workloads to distribute load across nodes. Use `kubectl describe node <node-name>` to inspect pressure.",
+    "source": "operations"
+  }
+]

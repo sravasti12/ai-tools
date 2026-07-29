@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Poetry
+poetry.lock
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Test output
+.pytest_cache/
+
+# Runtime files
+*.sqlite3
+*.db
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Other
+*.swp
